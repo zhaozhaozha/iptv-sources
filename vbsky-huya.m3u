@@ -203,12 +203,8 @@ http://111.59.139.82:11888/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=
 http://113.9.214.47:9003/hls/59/index.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" tvg-id="3" tvg-logo="https://tb.zbds.top/logo/浙江少儿.png" group-title="儿童频道", 浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
-#EXTINF:-1 tvg-name="中华小当家" tvg-id="中华小当家" tvg-logo="https://tb.zbds.top/logo/中华小当家.png" group-title="儿童频道", 中华小当家
-https://live.metshop.top/huya/11342413
 #EXTINF:-1 tvg-name="动漫秀场" tvg-id="1" tvg-logo="https://tb.zbds.top/logo/动漫秀场.png" group-title="儿童频道", 动漫秀场
 http://61.161.61.119:9004/hls/84/index.m3u8
-#EXTINF:-1 tvg-name="猫和老鼠" tvg-id="猫和老鼠" tvg-logo="https://tb.zbds.top/logo/猫和老鼠.png" group-title="儿童频道", 猫和老鼠
-https://live.metshop.top/huya/11352879
 #EXTINF:-1 tvg-name="福州少儿" tvg-id="福州少儿" tvg-logo="https://tb.zbds.top/logo/福州少儿.png" group-title="儿童频道", 福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-name="韩国EBS少儿" tvg-id="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="儿童频道", 韩国EBS少儿
@@ -1003,8 +999,6 @@ https://live.metshop.top/huya/21059567
 https://live.metshop.top/huya/11342425
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/26355781&huya&logo" group-title="虎牙频道",探索
 https://live.metshop.top/huya/26355781
-#EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/29863394&huya&logo" group-title="虎牙频道",斗破-萧炎
-https://live.metshop.top/huya/29863394
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/11352886&huya&logo" group-title="虎牙频道",电影_警匪
 https://live.metshop.top/huya/11352886
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/11352962&huya&logo" group-title="虎牙频道",电影_罪犯
@@ -1079,8 +1073,6 @@ https://live.metshop.top/huya/11601966
 https://live.metshop.top/huya/11602069
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/11342394&huya&logo" group-title="虎牙频道",樱桃小丸子
 https://live.metshop.top/huya/11342394
-#EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/30219264&huya&logo" group-title="虎牙频道",燕双鹰
-https://live.metshop.top/huya/30219264
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/26355767&huya&logo" group-title="虎牙频道",乌龙闯情关
 https://live.metshop.top/huya/26355767
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/11342430&huya&logo" group-title="虎牙频道",领带哥
@@ -1107,8 +1099,6 @@ https://live.metshop.top/huya/29982670
 https://live.metshop.top/huya/11342402
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/11342439&huya&logo" group-title="虎牙频道",我是詹密
 https://live.metshop.top/huya/11342439
-#EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/30590779&huya&logo" group-title="虎牙频道",新橙记
-https://live.metshop.top/huya/30590779
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/23650804&huya&logo" group-title="虎牙频道",马大帅
 https://live.metshop.top/huya/23650804
 #EXTINF:-1 tvg-logo="https://epg-1.iill.top/i/30523326&huya&logo" group-title="虎牙频道",家有儿女
@@ -1194,9 +1184,9 @@ https://live.metshop.top/huya/23734246
 #EXTINF:-1 tvg-name="射雕英雄传" group-title="虎牙频道",射雕英雄传
 https://live.metshop.top/huya/23824164
 #EXTINF:-1 tvg-name="天龙八部" group-title="虎牙频道",天龙八部
-https://live.ottiptv.cc/huya/20985816
+https://live.metshop.top/huya/20985816
 #EXTINF:-1 tvg-name="封神榜" group-title="虎牙频道",封神榜
-https://live.ottiptv.cc/huya/29465849
+https://live.metshop.top/huya/29465849
 #EXTINF:-1 tvg-name="西游记2" group-title="虎牙频道",西游记2
 https://live.metshop.top/huya/29465859
 #EXTINF:-1 tvg-name="活佛济公3" group-title="虎牙频道",活佛济公3
@@ -1210,9 +1200,9 @@ https://live.metshop.top/huya/29982675
 #EXTINF:-1 tvg-name="狄仁杰电影" group-title="虎牙频道",狄仁杰电影
 https://live.metshop.top/huya/30080229
 #EXTINF:-1 tvg-name="中华小当家" group-title="虎牙频道",中华小当家
-https://live.ottiptv.cc/huya/11342413
+https://live.metshop.top/huya/11342413
 #EXTINF:-1 tvg-name="猫和老鼠" group-title="虎牙频道",猫和老鼠
-https://live.ottiptv.cc/huya/11352879
+https://live.metshop.top/huya/11352879
 #EXTINF:-1 tvg-name="我摊牌啦 一起看热门大片" group-title="轮播剧场",我摊牌啦 一起看热门大片
 https://live.metshop.top/huya/880261
 #EXTINF:-1 tvg-name="赵本山 宋小宝 搞笑喜剧" group-title="轮播剧场",赵本山 宋小宝 搞笑喜剧
@@ -1233,8 +1223,6 @@ https://live.metshop.top/huya/31125245
 https://live.metshop.top/huya/31196942
 #EXTINF:-1 tvg-name="新七龙珠，武林大会" group-title="轮播剧场",新七龙珠，武林大会
 https://live.metshop.top/huya/25650806
-#EXTINF:-1 tvg-name="搞笑喜剧 赵本山" group-title="轮播剧场",搞笑喜剧 赵本山
-https://live.metshop.top/huya/30569910
 #EXTINF:-1 tvg-name="释小龙电影合集" group-title="轮播剧场",释小龙电影合集
 https://live.metshop.top/huya/30631747
 #EXTINF:-1 tvg-name="《僵尸道长》《僵约》等经典港剧" group-title="轮播剧场",《僵尸道长》《僵约》等经典港剧
@@ -1267,8 +1255,6 @@ https://live.metshop.top/huya/11602031
 https://live.metshop.top/huya/29465860
 #EXTINF:-1 tvg-name="老家门口唱大戏 比乡村爱情还好看" group-title="轮播剧场",老家门口唱大戏 比乡村爱情还好看
 https://live.metshop.top/huya/30439802
-#EXTINF:-1 tvg-name="[封神榜] 是命运操控英雄，还是英雄改写命运？" group-title="轮播剧场",[封神榜] 是命运操控英雄，还是英雄改写命运？
-https://live.metshop.top/huya/29465849
 #EXTINF:-1 tvg-name="奇幻电影里探险 交换人生重返20岁" group-title="轮播剧场",奇幻电影里探险 交换人生重返20岁
 https://live.metshop.top/huya/26355847
 #EXTINF:-1 tvg-name="危险犯罪电影 坚如磐石周处除三害" group-title="轮播剧场",危险犯罪电影 坚如磐石周处除三害
@@ -1445,8 +1431,6 @@ https://live.metshop.top/huya/21059529
 https://live.metshop.top/huya/20969098
 #EXTINF:-1 tvg-name="高达动画元祖的魅力" group-title="轮播剧场",高达动画元祖的魅力
 https://live.metshop.top/huya/23863809
-#EXTINF:-1 tvg-name="取经时沙僧写了本日记？！" group-title="轮播剧场",取经时沙僧写了本日记？！
-https://live.metshop.top/huya/30399989
 #EXTINF:-1 tvg-name="贺岁海外电影，春节笑哈哈" group-title="轮播剧场",贺岁海外电影，春节笑哈哈
 https://live.metshop.top/huya/29982623
 #EXTINF:-1 tvg-name="极速车王 各类赛车电影&纪录片" group-title="轮播剧场",极速车王 各类赛车电影&纪录片
